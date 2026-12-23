@@ -1,8 +1,10 @@
 <h1>Hi, I'm Aditya Singh</h1>
 
-**AI Engineer at [Optivaize](https://optivaize.nl)**, a Dutch AI agency. I build AI agents, automations and full-stack apps that run in production for e-commerce and B2B clients.
+**AI Engineer, open to work.** I'm looking for a full-time AI Engineer role (India or remote) and can join immediately.
 
-I'm also available for freelance work on [Upwork](https://www.upwork.com/freelancers/~0110adb323ff99945b).
+Until November 2026 I was an AI Engineer at [Optivaize](https://optivaize.nl), a Dutch AI agency, building AI agents, automations and full-stack apps that run in production for e-commerce and B2B clients.
+
+📫 Reach me at **singh0912aditya@gmail.com** or on [Upwork](https://www.upwork.com/freelancers/~0110adb323ff99945b).
 
 ### What I work on
 
@@ -11,12 +13,20 @@ I'm also available for freelance work on [Upwork](https://www.upwork.com/freelan
 - **Document AI**: OCR, structured extraction, validation, generated reports
 - **Full-stack apps**: FastAPI / Django backends, React + TypeScript front ends, Postgres, Docker, AWS
 
-### Recent client work (private repos)
+### Client work at Optivaize (private repos)
 
 - ERP to Shopify connector: order, stock and fulfilment sync across 3 live stores, with failure alerts
 - Finance dashboard: daily accounting API sync into Postgres, payment prediction and debtor risk scoring, Power BI
 - AI pipeline that generated and published 540+ product 3D/AR models to a live Shopify store
 - Client platform for managing AI agents, and a customer support chatbot for a webshop
+
+### Open-source contributions
+
+Bug fixes to [Hermes Agent](https://github.com/NousResearch/hermes-agent) (NousResearch, 275k★):
+
+- [#174471](https://github.com/NousResearch/hermes-agent/pull/174471): Slack `api_human_users` ignored for user-token posts from apps with a bot user; also closes a self-reply loop
+- [#175068](https://github.com/NousResearch/hermes-agent/pull/175068): macOS terminal tool put `/usr/bin` ahead of a zsh user's Homebrew/pyenv PATH
+- [#174143](https://github.com/NousResearch/hermes-agent/pull/174143): image cache dropped generated images when a model id contains `/`
 
 ### Public projects
 
