@@ -22,11 +22,14 @@ Until November 2026 I was an AI Engineer at [Optivaize](https://optivaize.nl), a
 
 ### Open-source contributions
 
-Bug fixes to [Hermes Agent](https://github.com/NousResearch/hermes-agent) (NousResearch, 275k★):
+Bug fixes to [Hermes Agent](https://github.com/NousResearch/hermes-agent) (NousResearch, 275k★), each reproduced and verified on a real machine:
 
 - [#174471](https://github.com/NousResearch/hermes-agent/pull/174471): Slack `api_human_users` ignored for user-token posts from apps with a bot user; also closes a self-reply loop
-- [#175068](https://github.com/NousResearch/hermes-agent/pull/175068): macOS terminal tool put `/usr/bin` ahead of a zsh user's Homebrew/pyenv PATH
+- [#175068](https://github.com/NousResearch/hermes-agent/pull/175068): macOS terminal tool put `/usr/bin` ahead of a zsh user's Homebrew/pyenv PATH (rebased a stalled PR onto the new layout, original author credited)
+- [#176719](https://github.com/NousResearch/hermes-agent/pull/176719): plugin installs failed with `Operation not permitted` when the checkout carried macOS `chflags` lock flags (rebased a stalled PR onto the new layout, original author credited)
 - [#174143](https://github.com/NousResearch/hermes-agent/pull/174143): image cache dropped generated images when a model id contains `/`
+
+Review: independently validated [#162001](https://github.com/NousResearch/hermes-agent/pull/162001) (macOS test-suite fixes) on a second Mac.
 
 ### Public projects
 
