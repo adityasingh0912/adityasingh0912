@@ -2,7 +2,7 @@
 
 **AI Engineer, open to work.** I'm looking for a full-time AI Engineer role (India or remote) and can join immediately.
 
-Until November 2026 I was an AI Engineer at [Optivaize](https://optivaize.nl), a Dutch AI agency, building AI agents, automations and full-stack apps that run in production for e-commerce and B2B clients.
+I was an AI Engineer at [Optivaize](https://optivaize.nl), a Dutch AI agency, building AI agents, automations and full-stack apps that run in production for e-commerce and B2B clients.
 
 📫 Reach me at **singh0912aditya@gmail.com** or on [Upwork](https://www.upwork.com/freelancers/~0110adb323ff99945b).
 
